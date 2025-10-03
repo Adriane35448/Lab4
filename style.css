@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+header {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 3px solid #000;
+}
+
+header .logo {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0 auto 10px;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+header h2 {
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: #555;
+}
+
+
+section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #000;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+
+.contact ul {
+  list-style: none;
+}
+
+.contact li {
+  margin-bottom: 5px;
+}
+
+.contact a {
+  color: #000;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+
+.portfolio a {
+  color: #000;
+  font-weight: bold;
+}
+
+
+article {
+  margin-bottom: 15px;
+}
+
+article h4 {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+article p {
+  margin-left: 10px;
+}
+
+
+.expertise ul {
+  list-style: square inside;
+  columns: 2;
+  column-gap: 20px;
+}
+
+.expertise li {
+  margin-bottom: 5px;
+}
+
+
+.awards article h4 {
+  font-weight: bold;
+}
+
+
+@media (max-width: 600px) {
+  .expertise ul {
+    columns: 1;
+  }
+}
