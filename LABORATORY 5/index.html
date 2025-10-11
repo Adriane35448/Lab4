@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo App - Fetch & DOM</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Todo List</h1>
+
+    <section class="form-section" aria-labelledby="form-heading">
+      <h2 id="form-heading">Add or Edit Todo</h2>
+      <form id="todo-form" novalidate>
+        <input type="hidden" id="todo-id" />
+        <div class="form-row">
+          <label for="todo-title">Title</label>
+          <input id="todo-title" name="title" type="text" required maxlength="200" />
+        </div>
+
+        <div class="form-row">
+          <label for="todo-desc">Description</label>
+          <input id="todo-desc" name="description" type="text" maxlength="500" />
+        </div>
+
+        <div class="form-row">
+          <label for="todo-done">
+            <input id="todo-done" name="done" type="checkbox" />
+            Completed
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="save-btn">Save</button>
+          <button type="button" id="cancel-btn" class="secondary">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="list-section" aria-labelledby="list-heading">
+      <h2 id="list-heading">Todo's</h2>
+      <div id="status" class="status" aria-live="polite"></div>
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
